@@ -6,7 +6,7 @@
 [![Central banks](https://img.shields.io/badge/sources-121%20central%20banks%20%2B%203%20tax%20authorities-1B7A40)](https://allratestoday.com/central-bank-rates-api/)
 [![Hosted MCP](https://img.shields.io/badge/MCP-allratestoday.com%2Fapi%2Fmcp-7c3aed)](https://allratestoday.com/api/mcp)
 
-Fetch the **official exchange rate published by a central bank or tax authority** from the
+Fetch the **official exchange rate published by a central bank or [tax authority](https://allratestoday.com/tax-authority-rates-api/)** from the
 [AllRatesToday Central Bank Rates API](https://allratestoday.com/central-bank-rates-api/) and put it where
 your books need it: the **QuickBooks Online `ExchangeRate` table**, or the **`CurrencyRate` field** on Xero
 invoices, bills, credit notes and manual journals.
